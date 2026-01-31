@@ -1,3 +1,9 @@
+# Screenshots
+
+![Login Screen](public/LoginScreen.png)
+
+![Dashboard Screen](public/DashboardScreen.png)
+
 # React + TypeScript + Vite
 
 A minimal React template with **Supabase Auth** and a dashboard shell: fixed title bar, fixed sidebar on desktop, and a collapsible sidebar with hamburger on mobile. Uses React Router, protected routes, and email/password sign-in.
